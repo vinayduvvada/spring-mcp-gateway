@@ -11,7 +11,7 @@ A Spring Boot starter that turns a Spring Boot application into an MCP gateway: 
 
 The Python analogue is IBM ContextForge. This library fills the same gap for Java and Spring shops that already run Spring Boot services and do not want a Python sidecar in front of their MCP servers.
 
-Status: 0.1.0 release candidate. The code, tests, and release engineering are prepared. It is not published to Maven Central, GitHub, or the MCP Registry yet. Publishing is the owner's decision. See DISTRIBUTION.md for the publish checklist.
+Status: 0.1.0. The source is public on GitHub and CI runs on JDK 17 and 21. Maven Central publishing and MCP Registry listing are next. See DISTRIBUTION.md for the publish checklist.
 
 ## What it does
 
