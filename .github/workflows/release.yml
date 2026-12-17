@@ -1,0 +1,52 @@
+name: Release to Maven Central
+
+# Manual only. This uploads a signed deployment to the Central Portal with
+# autoPublish=false (see pom.xml), so it stops at VALIDATED. A maintainer
+# still reviews and presses Publish in the Portal. Nothing here runs on push
+# or on a tag by itself.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type the version being released, for example 0.1.0"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: Deploy signed artifacts to Central Portal (validated, not auto-published)
+    runs-on: ubuntu-latest
+    environment: maven-central
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+      - name: Set up JDK 17 with Central credentials and GPG key
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: maven
+          server-id: central
+          server-username: MAVEN_USERNAME
+          server-password: MAVEN_PASSWORD
+          gpg-private-key: ${{ secrets.MAVEN_GPG_PRIVATE_KEY }}
+          gpg-passphrase: MAVEN_GPG_PASSPHRASE
+      - name: Check the confirmed version matches the POM
+        run: |
+          pom_version="$(mvn -q -DforceStdout help:evaluate -Dexpression=project.version)"
+          echo "POM version: $pom_version"
+          echo "Confirmed:   ${{ inputs.confirm }}"
+          test "$pom_version" = "${{ inputs.confirm }}"
+      - name: Verify, sign, and upload to Central Portal
+        env:
+          MAVEN_USERNAME: ${{ secrets.CENTRAL_TOKEN_USERNAME }}
+          MAVEN_PASSWORD: ${{ secrets.CENTRAL_TOKEN_PASSWORD }}
+          MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_GPG_PASSPHRASE }}
+        run: mvn -B -Prelease clean deploy -Dgpg.passphrase="$MAVEN_GPG_PASSPHRASE"
+      - name: Next step
+        run: |
+          echo "Deployment uploaded. Review it in the Central Portal and press Publish there."
+          echo "Do not tag or create the GitHub release until Central shows the artifacts."

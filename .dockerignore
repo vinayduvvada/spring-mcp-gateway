@@ -1,0 +1,9 @@
+.git
+.github
+**/target
+NEXT-STEPS.md
+spring-ai-agent-*.patch
+spring-ai-agent-*-NOTES.md
+docs
+examples
+*.md

@@ -1,0 +1,10 @@
+target/
+*.jar
+*.class
+.DS_Store
+.idea/
+*.iml
+.env
+NEXT-STEPS.md
+spring-ai-agent-*.patch
+spring-ai-agent-*-NOTES.md

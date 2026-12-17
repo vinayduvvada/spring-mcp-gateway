@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+mcp:
+  gateway:
+    # Security is off in the demo so it runs without an identity provider.
+    # Set security.enabled to true and configure spring.security.oauth2.resourceserver.jwt.issuer-uri
+    # to require a bearer token.
+    security:
+      enabled: false
+    upstreams:
+      - id: weather
+        base-url: http://localhost:9001/mcp
+        tools:
+          - get_forecast
+          - get_alerts
+      - id: search
+        base-url: http://localhost:9002/mcp
+        tools:
+          - search_*
+    rbac:
+      # get_* is public: a rule with no roles and no scopes allows any caller.
+      # search_* needs the mcp-user role, so anonymous demo calls to it get 403.
+      # Tools with no rule at all are denied by default.
+      - tool: get_*
+      - tool: search_*
+        roles:
+          - mcp-user
+    server-card:
+      name: spring-mcp-gateway-demo
+      description: Demo gateway fronting example weather and search MCP servers.
+      version: 0.1.0

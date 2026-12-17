@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.vinayduvvada/spring-mcp-gateway",
+  "title": "spring-mcp-gateway",
+  "description": "Spring Boot MCP gateway with federation, OAuth 2.1 auth, per-tool RBAC, and audit logging.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/vinayduvvada/spring-mcp-gateway",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.example.com/mcp"
+    }
+  ]
+}

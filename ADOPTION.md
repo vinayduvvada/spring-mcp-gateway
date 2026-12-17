@@ -1,0 +1,34 @@
+# Adoption tracking
+
+This file tracks real adoption so the library's significance can be shown with evidence, not claims. Every number here needs a source and a date. Tracking starts at the first public publish. Until then every table below is empty on purpose. Do not fill in estimates or projections. Published artifacts are `io.github.vinayduvvada:spring-mcp-gateway`, `io.github.vinayduvvada:spring-mcp-gateway-core`, and `io.github.vinayduvvada:spring-mcp-gateway-starter`. The demo artifact is not published.
+
+## Monthly numbers
+
+| Month | Maven Central artifact page | mvnrepository usages | GitHub dependents (Used by) | GitHub stars | GitHub forks | External issues | External PRs | Source and date |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |
+
+Notes on sources:
+
+- Maven Central does not publish per-artifact download counts. Use the GitHub dependents graph and mvnrepository usages as the adoption proxy, and state that limitation when citing numbers.
+- PyPI counts do not apply. This is a Java library.
+- Star counts move daily. Record the date with every snapshot.
+
+## Quarterly snapshots
+
+| Quarter | Stars | Dependents | Named production users | Third-party write-ups | Maintainer status | Notes |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |
+
+## Named users
+
+| Organisation | Contact or public reference | Since | What they run it for |
+|---|---|---|---|
+|  |  |  |  |
+
+A named user counts only with a public reference or a letter from the user. Do not list an organisation on the basis of a download alone.
+
+## Measurement hygiene
+
+- Screenshot and archive the Maven Central, mvnrepository, GitHub dependents, and Registry pages each quarter. Counts are point in time and cannot be reconstructed later.
+- Never cite a download number without its source and date.
