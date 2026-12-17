@@ -2,9 +2,9 @@
 
 All notable changes to spring-mcp-gateway are recorded here. The format follows Keep a Changelog, and versions follow Semantic Versioning.
 
-## 0.1.0
+## 0.1.0 - 2026-12-16
 
-Status: prepared, not yet published.
+Published to Maven Central on December 16, 2026: `io.github.vinayduvvada:spring-mcp-gateway`, `io.github.vinayduvvada:spring-mcp-gateway-core`, and `io.github.vinayduvvada:spring-mcp-gateway-starter`.
 
 ### Added
 

@@ -1,6 +1,6 @@
 # Distribution checklist
 
-Status: prepared, not published. Nothing in this file has been submitted. Publishing is the owner's decision, in the order below.
+Status: GitHub repository public and Maven Central 0.1.0 published on December 16, 2026. Remaining: tag v0.1.0 and GitHub release, repository topics and private vulnerability reporting, then the registry and listing steps below.
 
 ## 1. GitHub repository
 

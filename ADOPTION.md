@@ -1,12 +1,12 @@
 # Adoption tracking
 
-This file tracks real adoption so the library's significance can be shown with evidence, not claims. Every number here needs a source and a date. Tracking starts at the first public publish. Until then every table below is empty on purpose. Do not fill in estimates or projections. Published artifacts are `io.github.vinayduvvada:spring-mcp-gateway`, `io.github.vinayduvvada:spring-mcp-gateway-core`, and `io.github.vinayduvvada:spring-mcp-gateway-starter`. The demo artifact is not published.
+This file tracks real adoption so the library's significance can be shown with evidence, not claims. Every number here needs a source and a date. Tracking started at the first public publish, Maven Central on December 16, 2026. Do not fill in estimates or projections. Published artifacts are `io.github.vinayduvvada:spring-mcp-gateway`, `io.github.vinayduvvada:spring-mcp-gateway-core`, and `io.github.vinayduvvada:spring-mcp-gateway-starter`. The demo artifact is not published.
 
 ## Monthly numbers
 
 | Month | Maven Central artifact page | mvnrepository usages | GitHub dependents (Used by) | GitHub stars | GitHub forks | External issues | External PRs | Source and date |
 |---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |  |  |
+| 2026-12 | [starter](https://central.sonatype.com/artifact/io.github.vinayduvvada/spring-mcp-gateway-starter/0.1.0) | not indexed yet | not recorded | not recorded | not recorded | not recorded | not recorded | Maven Central artifact pages live, verified December 16, 2026 |
 
 Notes on sources:
 
