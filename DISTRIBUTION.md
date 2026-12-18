@@ -1,6 +1,6 @@
 # Distribution checklist
 
-Status: GitHub repository public and Maven Central 0.1.0 published on December 16, 2026. Remaining: tag v0.1.0 and GitHub release, repository topics and private vulnerability reporting, then the registry and listing steps below.
+Status: GitHub repository public, Maven Central 0.1.0 published on December 16, 2026, tag v0.1.0 and GitHub release published, repository topics set and private vulnerability reporting enabled. The multi-arch demo image `ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0` is public on GHCR and the Official MCP Registry listing `io.github.vinayduvvada/spring-mcp-gateway` 0.1.0 was published and verified active and latest on December 17, 2026. Remaining: Glama claim and awesome-list submissions below.
 
 ## 1. GitHub repository
 
@@ -69,21 +69,18 @@ Sources: https://central.sonatype.org/publish/publish-portal-maven/ and https://
 
 mvnrepository and libraries.io index Maven Central automatically. No submission is needed. After the first publish, check both pages, confirm the starter and core artifacts appear, and record the links in ADOPTION.md.
 
-## 4. MCP Registry: do not list yet
+## 4. MCP Registry: listed
 
-Draft: `docs/distribution/server.json`.
+Listed in the Official MCP Registry as `io.github.vinayduvvada/spring-mcp-gateway` version 0.1.0, published December 17, 2026 and verified active and latest the same day. The listing uses the OCI route, since the Registry package types do not include Maven or Java packages:
 
-Do not submit it in its current form. Two blockers:
+- Package: `ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0`, public on GHCR, built for linux/amd64 and linux/arm64. The Registry validator requires a linux/amd64 variant, so an arm64-only image built on Apple Silicon is rejected. Build multi-arch with `docker buildx build --platform linux/amd64,linux/arm64 --provenance=false --push`.
+- The Dockerfile carries `LABEL io.modelcontextprotocol.server.name="io.github.vinayduvvada/spring-mcp-gateway"`, matching the server name, as the Registry requires for OCI packages.
+- Transport is streamable-http at `http://localhost:8080/mcp`, describing the demo image honestly. It is not a stdio server and there is no hosted public endpoint.
+- The published `server.json` lives in the repository root. For a future version, update it, rebuild and push the image, then run `mcp-publisher login github` and `mcp-publisher publish` back to back, since the registry token is short-lived.
 
-- The Registry package types do not include Maven or Java packages, so the starter cannot be listed as a package.
-- A remote listing needs a real publicly accessible MCP endpoint. The draft uses `https://gateway.example.com/mcp` as a placeholder. Never submit a placeholder, localhost, or example URL.
+Never submit the old `docs/distribution/server.json` placeholder draft. It uses `https://gateway.example.com/mcp` as a placeholder URL, and a placeholder, localhost, or example URL must never be submitted as a remote listing.
 
-List later only if one of these becomes true:
-
-- You operate a real public gateway endpoint and replace the placeholder URL with it.
-- You publish a runnable OCI image and list it with `registryType: "oci"` plus the required image label. The Dockerfile now carries `LABEL io.modelcontextprotocol.server.name="io.github.vinayduvvada/spring-mcp-gateway"` (added Dec 15, 2026), so the remaining step is publishing the demo image, for example to GHCR, and using the OCI form of server.json. Note the demo image serves Streamable HTTP on port 8080, it is not a stdio server, so the registry entry must describe that honestly.
-
-The Registry was in preview when this was prepared, with possible breaking changes or data resets. Re-check the current schema before any submission.
+The Registry was in preview when this was prepared, with possible breaking changes or data resets. Re-check the current schema before any future submission.
 
 ## 5. Awesome lists
 

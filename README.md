@@ -11,7 +11,7 @@ A Spring Boot starter that turns a Spring Boot application into an MCP gateway: 
 
 The Python analogue is IBM ContextForge. This library fills the same gap for Java and Spring shops that already run Spring Boot services and do not want a Python sidecar in front of their MCP servers.
 
-Status: 0.1.0, published to Maven Central on December 16, 2026. The source is public on GitHub and CI runs on JDK 17 and 21. MCP Registry listing is next. See DISTRIBUTION.md for the publish checklist.
+Status: 0.1.0, published to Maven Central on December 16, 2026. The source is public on GitHub and CI runs on JDK 17 and 21. Listed in the Official MCP Registry as `io.github.vinayduvvada/spring-mcp-gateway`. See DISTRIBUTION.md for the publish checklist.
 
 ## What it does
 
@@ -172,7 +172,7 @@ curl -X POST http://localhost:8080/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
 ```
 
-A `Dockerfile` is included for a runnable demo image. It is not published.
+A `Dockerfile` is included for a runnable demo image, published as `ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0` for linux/amd64 and linux/arm64. Run it with `docker run -p 8080:8080 ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0`.
 
 ## Architecture
 
