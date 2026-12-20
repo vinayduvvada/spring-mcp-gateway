@@ -6,7 +6,7 @@ This file tracks real adoption so the library's significance can be shown with e
 
 | Month | Maven Central artifact page | mvnrepository usages | GitHub dependents (Used by) | GitHub stars | GitHub forks | External issues | External PRs | Source and date |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12 | [starter](https://central.sonatype.com/artifact/io.github.vinayduvvada/spring-mcp-gateway-starter/0.1.0) | not indexed yet | not recorded | not recorded | not recorded | not recorded | not recorded | Maven Central artifact pages live, verified December 16, 2026; Official MCP Registry `io.github.vinayduvvada/spring-mcp-gateway` 0.1.0 active and latest, verified December 17, 2026 |
+| 2026-12 | [starter](https://central.sonatype.com/artifact/io.github.vinayduvvada/spring-mcp-gateway-starter/0.1.0) | not indexed yet | not recorded | not recorded | not recorded | not recorded | not recorded | Maven Central artifact pages live, verified December 16, 2026; Official MCP Registry `io.github.vinayduvvada/spring-mcp-gateway` 0.1.0 active and latest, verified December 17, 2026; Glama claimed, release 0.1.0 Latest, discovery 67%, December 17, 2026; TensorBlock Frameworks entry merged December 18, 2026 (PR #10579), profile https://tensorblock.co/mcp/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5; mcpservers.org free form submitted December 17, 2026, approved and live at https://mcpservers.org/servers/vinayduvvada/spring-mcp-gateway, checked December 19, 2026 |
 
 Notes on sources:
 

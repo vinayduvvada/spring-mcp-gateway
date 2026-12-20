@@ -4,6 +4,9 @@
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.vinayduvvada/spring-mcp-gateway-starter.svg)](https://central.sonatype.com/artifact/io.github.vinayduvvada/spring-mcp-gateway-starter)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Java](https://img.shields.io/badge/Java-17%2B-orange.svg)](pom.xml)
+[![spring-mcp-gateway MCP server](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/vinayduvvada/spring-mcp-gateway)
 
 <!-- mcp-name: io.github.vinayduvvada/spring-mcp-gateway -->
 
@@ -11,7 +14,7 @@ A Spring Boot starter that turns a Spring Boot application into an MCP gateway: 
 
 The Python analogue is IBM ContextForge. This library fills the same gap for Java and Spring shops that already run Spring Boot services and do not want a Python sidecar in front of their MCP servers.
 
-Status: 0.1.0, published to Maven Central on December 16, 2026. The source is public on GitHub and CI runs on JDK 17 and 21. Listed in the Official MCP Registry as `io.github.vinayduvvada/spring-mcp-gateway`. See DISTRIBUTION.md for the publish checklist.
+Status: 0.1.0, published to Maven Central on December 16, 2026. The source is public on GitHub and CI runs on JDK 17 and 21. Listed in the Official MCP Registry as `io.github.vinayduvvada/spring-mcp-gateway`, claimed on Glama with release 0.1.0, indexed on TensorBlock, and listed on mcpservers.org. See DISTRIBUTION.md for the publish checklist.
 
 ## What it does
 

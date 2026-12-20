@@ -1,6 +1,6 @@
 # Distribution checklist
 
-Status: GitHub repository public, Maven Central 0.1.0 published on December 16, 2026, tag v0.1.0 and GitHub release published, repository topics set and private vulnerability reporting enabled. The multi-arch demo image `ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0` is public on GHCR and the Official MCP Registry listing `io.github.vinayduvvada/spring-mcp-gateway` 0.1.0 was published and verified active and latest on December 17, 2026. Remaining: Glama claim and awesome-list submissions below.
+Status: GitHub repository public, Maven Central 0.1.0 published on December 16, 2026, tag v0.1.0 and GitHub release published, repository topics set and private vulnerability reporting enabled. The multi-arch demo image `ghcr.io/vinayduvvada/spring-mcp-gateway:0.1.0` is public on GHCR and the Official MCP Registry listing `io.github.vinayduvvada/spring-mcp-gateway` 0.1.0 was published and verified active and latest on December 17, 2026. Glama listing claimed with release 0.1.0 published on December 17, 2026. TensorBlock awesome-mcp-servers entry merged December 18, 2026. mcpservers.org listing approved and live, checked December 19, 2026. Remaining: PulseMCP registry import check.
 
 ## 1. GitHub repository
 
@@ -82,21 +82,23 @@ Never submit the old `docs/distribution/server.json` placeholder draft. It uses 
 
 The Registry was in preview when this was prepared, with possible breaking changes or data resets. Re-check the current schema before any future submission.
 
-## 5. Awesome lists
+## 5. Directory listings
 
-### awesome-mcp-servers
+### Glama: claimed
 
-Plausible fit after public launch, under Aggregators. Prerequisites:
+Listed and claimed at https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway on December 17, 2026. Categories: Agent Security and Developer Tools. The build test bridges stdio to the demo over Streamable HTTP: Glama's proxy listens on port 8080, so the demo runs on port 18080 inside the Glama build and the bridge connects to `http://localhost:18080/mcp`. Release 0.1.0 is published as Latest with Auto-Release on; discovery score was 67% at publish time. The score badge is in README.md. Maintainer file `glama.json` is in the repository root.
 
-1. Public GitHub repository.
-2. Listed and claimed on Glama with quality and security scores. Glama likely needs the included Dockerfile and a runnable demo that answers `tools/list`.
-3. Confirm the demo image builds and the gateway returns valid error tool entries when example upstreams are down.
+### TensorBlock: merged
 
-Ready-to-paste entry draft. Replace the Glama badge path after claiming the Glama listing, and match the list format at submission time.
+Entry merged into `docs/frameworks.md` in TensorBlock/awesome-mcp-servers on December 18, 2026 (PR #10579). Profile: https://tensorblock.co/mcp/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5. The TensorBlock badge is in README.md.
 
-```markdown
-- [vinayduvvada/spring-mcp-gateway](https://github.com/vinayduvvada/spring-mcp-gateway) [![vinayduvvada/spring-mcp-gateway MCP server](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway) ☕ 🏠 - Spring Boot MCP gateway starter with federation, OAuth 2.1 auth, per-tool RBAC, audit logging, and Server Card publishing.
-```
+### mcpservers.org: live
+
+Free form submitted December 17, 2026, Development category, remote connection unticked since there is no hosted public endpoint. Approved and live at https://mcpservers.org/servers/vinayduvvada/spring-mcp-gateway, checked December 19, 2026. The mcpservers.org badge is in README.md.
+
+### PulseMCP: registry-fed
+
+PulseMCP submissions were paused when checked December 17, 2026, and it imports from the Official MCP Registry, where this server is already listed. No submission action; check for the import and claim if it appears.
 
 ### awesome-spring
 
