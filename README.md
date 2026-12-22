@@ -7,6 +7,7 @@
 [![spring-mcp-gateway MCP server](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/vinayduvvada/spring-mcp-gateway)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vinayduvvada-spring-mcp-gateway-e822c7f5)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/vinayduvvada/spring-mcp-gateway)
+[![M8ven Score](https://m8ven.ai/badge/mcp/vinayduvvada-spring-mcp-gateway-ddj289?v=045e62a753fbae0dd95de0f493399ce7)](https://m8ven.ai/mcp/vinayduvvada/spring-mcp-gateway-ddj289?s=readme)
 
 <!-- mcp-name: io.github.vinayduvvada/spring-mcp-gateway -->
 
